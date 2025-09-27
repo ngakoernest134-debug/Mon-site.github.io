@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Offres - Cam's Shoes</title>
+<style>
+  /* --- Fond flouté --- */
+  body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #f5f5f5;
+    background: #0d0d0d;
+    position: relative;
+    overflow-x: hidden;
+  }
+  body::before {
+    content: "";
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: url("image/fond1.png") no-repeat center center/cover;
+    filter: blur(10px) brightness(0.5);
+    z-index: -1;
+  }
+
+  /* --- Header --- */
+  header {
+    background-color: rgba(13, 13, 13, 0.9);
+    border-bottom: 2px solid #d4af37;
+    text-align: center;
+    padding: 25px 0;
+  }
+  header h1 {
+    color: #d4af37;
+    margin: 0;
+  }
+  nav a {
+    color: #f5f5f5;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+  }
+  nav a:hover {
+    color: #d4af37;
+  }
+
+  /* --- Contenu principal --- */
+  main {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+  }
+  h2 {
+    color: #d4af37;
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 32px;
+  }
+
+  /* --- Cartes offres --- */
+  .offre {
+    background: rgba(0, 0, 0, 0.7);
+    border: 1px solid rgba(212, 175, 55, 0.3);
+    border-radius: 12px;
+    padding: 20px;
+    margin: 20px 0;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.6);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  .offre:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.8);
+  }
+  .offre h3 {
+    margin-top: 0;
+    color: #d4af37;
+  }
+
+  /* --- Footer --- */
+  footer {
+    background-color: rgba(13, 13, 13, 0.9);
+    border-top: 2px solid #d4af37;
+    text-align: center;
+    padding: 15px;
+    margin-top: 50px;
+    font-size: 14px;
+  }
+  footer span {
+    color: #d4af37;
+  }
+  /* --- Footer --- */
+  footer {
+      background-color: rgba(13, 13, 13, 0.9);
+      border-top: 2px solid #d4af37;
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+    }
+    footer span {
+      color: #d4af37;
+    }
+    .footer-links {
+      margin-top: 10px;
+    }
+    .footer-links a {
+      margin: 0 10px;
+      display: inline-block;
+      transition: transform 0.3s ease;
+    }
+    .footer-links a img {
+      width: 24px;
+      height: 24px;
+      filter: brightness(1.2); /* rend les icônes plus visibles */
+    }
+    .footer-links a:hover {
+      transform: scale(1.2);
+    }
+
+    /* --- Infos contact sous le footer --- */
+    .contact-info {
+      background: #111;
+      color: #f5f5f5;
+      padding: 20px;
+      text-align: center;
+      font-size: 14px;
+    }
+    .contact-info h3 {
+      color: #d4af37;
+      margin-bottom: 10px;
+    }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Cam's Shoes</h1>
+  <nav>
+    <a href="index.html">Accueil</a>
+    <a href="products.html">Produits</a>
+    <a href="offres.html">Offres</a>
+    <a href="lookbook.html">Lookbook</a>
+    <a href="cart.html">Panier</a>
+  </nav>
+</header>
+
+<main>
+  <h2>Nos Offres Spéciales</h2>
+
+  <div class="offre">
+    <h3>Puma Runner</h3>
+    <p>15000fcf à 9000 fcfa en édition limitée.</p>
+    
+  </div>
+  <div class="offre">
+    <h3>Travis Scott Shoes</h3>
+    <p>9000fcfa à 7000fcfa seulement cette semaine.</p>
+  </div>
+  <div class="offre">
+    <h3>Nike Dunk</h3>
+    <p>8000fcfa à 6000fcfa pour nos 10 premiers clients</p>
+  </div>
+  <div class="offre">
+    <h3>Nike Air Zoom</h3>
+    <p>5000fcfa à 4000fcfa une offre à ne pas râter</p>
+  </div>
+  <div class="offre">
+    <h3>Yeezy 700</h3>
+    <p>10000fcfa à 8000fcfa seulement cette semaine</p>
+  </div>
+  <div class="offre">
+    <h3>Yeezy Boost</h3>
+    <p>10000fcfa à 8000fcfa seulement cette semaine</p>
+  </div>
+  <div class="offre">
+    <h3>Timberland</h3>
+    <p>15000fcfa à 12000fcfa uniquement pendant 2 jours</p>
+  </div>
+  <div class="offre">
+    <h3>Mocassin Femme</h3>
+    <p>6000fcfa à 4000fcfa des prix imbattables</p>
+  </div>
+  <div class="offre">
+    <h3>Mule Zara</h3>
+    <p>4000fcfa à 3500fcfa seulement jusqu'a demain</p>
+  </div>
+  <div class="offre">
+    <h3>Chaussure Plate</h3>
+    <p>6000fcfa à 4000fcfa uniquement aujourd'hui</p>
+  </div>
+</main>
+
+<footer>
+  <p>&copy; <span>2025 Cam's Shoes</span> – Tous droits réservés</p>
+  
+    <div class="footer-links">
+      <a href="https://wa.me/+237 698902434" target="_blank" title="Contact WhatsApp">
+        <img src="image/whatsapp.jfif" alt="WhatsApp">
+      </a>
+      <a href="https://www.facebook.com/votrepage" target="_blank" title="Facebook">
+        <img src="image/facebook.png" alt="Facebook">
+      </a>
+      <a href="tel:+237 698902434" title="Appeler Cam's Shoes">
+        <img src="image/telephone.png" alt="Téléphone">
+      </a>
+    </div>
+  </footer>
+
+  <!-- Zone de contact / info -->
+  <div class="contact-info">
+    <h3>Contact & Informations</h3>
+    <p>Email : Cam'sShoes@gmail.com</p>
+    <p>Téléphone : +237 698902434</p>
+    <p>Adresse : Douala-yassa</p>
+    <p>Horaires : Lundi - Samedi : 10h à 19h</p>
+</footer>
+
+</body>
+</html>
